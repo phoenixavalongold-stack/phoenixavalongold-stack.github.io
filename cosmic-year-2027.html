@@ -1,0 +1,1289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>COSMIC YEAR 2027 — The Singularity · Phoenix Avalon Gold</title>
+<meta name="description" content="A psychedelic tropical astrology horoscope for all twelve signs. Love, Light & the Singularity. By Phoenix Avalon Gold.">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Space+Grotesk:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+
+  :root {
+    --purple-deep: #1a0a2e;
+    --purple-mid: #2d1b4e;
+    --purple-bright: #6b2d8b;
+    --pink-electric: #ff2d95;
+    --pink-soft: #ff6bb5;
+    --turquoise: #00f5d4;
+    --turquoise-deep: #00c4a7;
+    --orange-sunset: #ff6b35;
+    --yellow-gold: #ffd166;
+    --yellow-soft: #ffe8a3;
+    --cream: #f8f0e3;
+    --white-glow: #fff8f0;
+    --black-cosmic: #0a0414;
+  }
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'Space Grotesk', system-ui, sans-serif;
+    background: var(--black-cosmic);
+    color: var(--cream);
+    line-height: 1.65;
+    overflow-x: hidden;
+    min-height: 100vh;
+  }
+
+  /* Psychedelic background */
+  .cosmic-bg {
+    position: fixed;
+    inset: 0;
+    z-index: -2;
+    background: 
+      radial-gradient(ellipse at 20% 20%, rgba(107, 45, 139, 0.4) 0%, transparent 50%),
+      radial-gradient(ellipse at 80% 80%, rgba(255, 45, 149, 0.25) 0%, transparent 50%),
+      radial-gradient(ellipse at 50% 50%, rgba(0, 245, 212, 0.1) 0%, transparent 60%),
+      linear-gradient(180deg, #0a0414 0%, #1a0a2e 40%, #0f0620 100%);
+  }
+
+  .stars {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background-image: 
+      radial-gradient(1px 1px at 20px 30px, #fff, transparent),
+      radial-gradient(1px 1px at 40px 70px, rgba(255,209,102,0.8), transparent),
+      radial-gradient(1.5px 1.5px at 90px 40px, #fff, transparent),
+      radial-gradient(1px 1px at 130px 80px, rgba(0,245,212,0.7), transparent),
+      radial-gradient(1px 1px at 160px 120px, #fff, transparent),
+      radial-gradient(2px 2px at 200px 50px, rgba(255,45,149,0.6), transparent),
+      radial-gradient(1px 1px at 250px 160px, #fff, transparent),
+      radial-gradient(1px 1px at 300px 90px, rgba(255,209,102,0.7), transparent),
+      radial-gradient(1.5px 1.5px at 350px 140px, #fff, transparent),
+      radial-gradient(1px 1px at 400px 60px, rgba(0,245,212,0.5), transparent);
+    background-size: 450px 200px;
+    animation: twinkle 8s ease-in-out infinite alternate;
+    opacity: 0.6;
+  }
+
+  @keyframes twinkle {
+    0% { opacity: 0.4; }
+    100% { opacity: 0.75; }
+  }
+
+  /* Typography */
+  h1, h2, h3, h4 {
+    font-family: 'Cinzel', serif;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+  }
+
+  .script {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+  }
+
+  /* Layout */
+  .container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 1.25rem;
+  }
+
+  /* Header / Hero */
+  header {
+    position: relative;
+    padding: 3.5rem 1.25rem 4rem;
+    text-align: center;
+    overflow: hidden;
+  }
+
+  .hero-glow {
+    position: absolute;
+    top: -20%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 140%;
+    height: 80%;
+    background: radial-gradient(ellipse, rgba(255, 45, 149, 0.18) 0%, rgba(107, 45, 139, 0.12) 40%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .publication-tag {
+    display: inline-block;
+    font-size: 0.7rem;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: var(--turquoise);
+    margin-bottom: 1rem;
+    border: 1px solid rgba(0, 245, 212, 0.4);
+    padding: 0.35rem 1rem;
+    border-radius: 999px;
+    background: rgba(0, 245, 212, 0.08);
+  }
+
+  .hero-title {
+    font-size: clamp(2.4rem, 8vw, 4.2rem);
+    line-height: 1.05;
+    background: linear-gradient(135deg, var(--yellow-gold) 0%, var(--pink-electric) 45%, var(--turquoise) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    text-shadow: 0 0 40px rgba(255, 45, 149, 0.3);
+    margin-bottom: 0.5rem;
+  }
+
+  .hero-sub {
+    font-size: clamp(1.1rem, 3.5vw, 1.55rem);
+    color: var(--pink-soft);
+    font-weight: 400;
+    margin-bottom: 0.75rem;
+  }
+
+  .hero-tagline {
+    font-size: 1rem;
+    color: var(--yellow-soft);
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    margin-bottom: 1.5rem;
+  }
+
+  .byline {
+    font-size: 0.95rem;
+    color: rgba(248, 240, 227, 0.75);
+  }
+
+  .byline strong {
+    color: var(--turquoise);
+    font-weight: 600;
+  }
+
+  /* Navigation */
+  nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(10, 4, 20, 0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255, 45, 149, 0.25);
+    padding: 0.6rem 0;
+  }
+
+  .nav-inner {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.4rem 0.75rem;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 1rem;
+  }
+
+  .nav-inner a {
+    color: var(--cream);
+    text-decoration: none;
+    font-size: 0.78rem;
+    letter-spacing: 0.06em;
+    padding: 0.35rem 0.7rem;
+    border-radius: 999px;
+    border: 1px solid transparent;
+    transition: all 0.25s ease;
+    text-transform: uppercase;
+  }
+
+  .nav-inner a:hover,
+  .nav-inner a:focus {
+    color: var(--black-cosmic);
+    background: linear-gradient(135deg, var(--pink-electric), var(--turquoise));
+    border-color: transparent;
+    transform: translateY(-1px);
+  }
+
+  /* Sections */
+  section {
+    padding: 3.5rem 0;
+  }
+
+  .section-title {
+    text-align: center;
+    font-size: clamp(1.7rem, 5vw, 2.4rem);
+    margin-bottom: 0.5rem;
+    background: linear-gradient(90deg, var(--yellow-gold), var(--pink-electric));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .section-intro {
+    text-align: center;
+    max-width: 680px;
+    margin: 0 auto 2.5rem;
+    color: rgba(248, 240, 227, 0.85);
+    font-size: 1.05rem;
+  }
+
+  /* Cards & panels */
+  .panel {
+    background: linear-gradient(145deg, rgba(45, 27, 78, 0.7), rgba(26, 10, 46, 0.85));
+    border: 1px solid rgba(255, 45, 149, 0.2);
+    border-radius: 1.25rem;
+    padding: 1.75rem 1.5rem;
+    margin-bottom: 1.5rem;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .panel::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--pink-electric), var(--turquoise), var(--yellow-gold));
+    opacity: 0.8;
+  }
+
+  .panel:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 40px rgba(255, 45, 149, 0.15);
+  }
+
+  /* Planetary overview grid */
+  .planet-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.25rem;
+    margin-top: 1.5rem;
+  }
+
+  .planet-card {
+    background: rgba(26, 10, 46, 0.6);
+    border: 1px solid rgba(0, 245, 212, 0.2);
+    border-radius: 1rem;
+    padding: 1.25rem;
+    text-align: center;
+    transition: all 0.3s ease;
+  }
+
+  .planet-card:hover {
+    border-color: var(--turquoise);
+    box-shadow: 0 0 25px rgba(0, 245, 212, 0.15);
+  }
+
+  .planet-symbol {
+    font-size: 2rem;
+    margin-bottom: 0.4rem;
+    display: block;
+  }
+
+  .planet-name {
+    font-family: 'Cinzel', serif;
+    font-size: 1.05rem;
+    color: var(--yellow-gold);
+    margin-bottom: 0.35rem;
+  }
+
+  .planet-pos {
+    font-size: 0.9rem;
+    color: var(--turquoise);
+    margin-bottom: 0.5rem;
+  }
+
+  .planet-desc {
+    font-size: 0.85rem;
+    color: rgba(248, 240, 227, 0.8);
+    line-height: 1.5;
+  }
+
+  /* Eclipse calendar */
+  .eclipse-list {
+    display: grid;
+    gap: 1rem;
+  }
+
+  .eclipse-item {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 1rem;
+    align-items: start;
+    background: rgba(26, 10, 46, 0.55);
+    border-radius: 0.9rem;
+    padding: 1.1rem 1.25rem;
+    border-left: 4px solid var(--pink-electric);
+  }
+
+  .eclipse-item.solar {
+    border-left-color: var(--yellow-gold);
+  }
+
+  .eclipse-date {
+    font-family: 'Cinzel', serif;
+    font-size: 0.85rem;
+    color: var(--yellow-gold);
+    white-space: nowrap;
+    min-width: 110px;
+  }
+
+  .eclipse-type {
+    font-weight: 600;
+    color: var(--pink-soft);
+    margin-bottom: 0.2rem;
+  }
+
+  .eclipse-sign {
+    font-size: 0.9rem;
+    color: var(--turquoise);
+  }
+
+  .eclipse-note {
+    font-size: 0.85rem;
+    color: rgba(248, 240, 227, 0.75);
+    margin-top: 0.25rem;
+  }
+
+  /* Sign navigation pills */
+  .sign-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .sign-nav a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.45rem 0.9rem;
+    border-radius: 999px;
+    background: rgba(45, 27, 78, 0.7);
+    border: 1px solid rgba(255, 45, 149, 0.3);
+    color: var(--cream);
+    text-decoration: none;
+    font-size: 0.85rem;
+    transition: all 0.25s ease;
+  }
+
+  .sign-nav a:hover {
+    background: linear-gradient(135deg, var(--purple-bright), var(--pink-electric));
+    border-color: transparent;
+    transform: scale(1.05);
+  }
+
+  /* Individual sign sections */
+  .sign-section {
+    margin-bottom: 2.5rem;
+    scroll-margin-top: 4.5rem;
+  }
+
+  .sign-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+    flex-wrap: wrap;
+  }
+
+  .sign-glyph {
+    font-size: 2.8rem;
+    line-height: 1;
+    width: 70px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: linear-gradient(135deg, rgba(255, 45, 149, 0.25), rgba(0, 245, 212, 0.2));
+    border: 2px solid rgba(255, 209, 102, 0.4);
+    flex-shrink: 0;
+  }
+
+  .sign-title-block h3 {
+    font-size: 1.7rem;
+    color: var(--yellow-gold);
+    margin-bottom: 0.15rem;
+  }
+
+  .sign-dates {
+    font-size: 0.85rem;
+    color: var(--turquoise);
+    letter-spacing: 0.05em;
+  }
+
+  .sign-body {
+    display: grid;
+    gap: 1rem;
+  }
+
+  .forecast-block {
+    background: rgba(10, 4, 20, 0.45);
+    border-radius: 0.85rem;
+    padding: 1.1rem 1.25rem;
+    border: 1px solid rgba(107, 45, 139, 0.35);
+  }
+
+  .forecast-block h4 {
+    font-size: 0.95rem;
+    color: var(--pink-soft);
+    margin-bottom: 0.45rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .forecast-block p {
+    font-size: 0.95rem;
+    color: rgba(248, 240, 227, 0.9);
+  }
+
+  .mantra {
+    margin-top: 1rem;
+    padding: 1rem 1.25rem;
+    background: linear-gradient(135deg, rgba(255, 45, 149, 0.15), rgba(0, 245, 212, 0.1));
+    border-radius: 0.85rem;
+    border: 1px solid rgba(255, 209, 102, 0.3);
+    text-align: center;
+  }
+
+  .mantra-label {
+    font-size: 0.7rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--yellow-gold);
+    margin-bottom: 0.35rem;
+  }
+
+  .mantra-text {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 1.15rem;
+    color: var(--cream);
+  }
+
+  /* Road to 2036 */
+  .singularity-panel {
+    background: linear-gradient(160deg, rgba(26, 10, 46, 0.9), rgba(10, 4, 20, 0.95));
+    border: 1px solid rgba(0, 245, 212, 0.3);
+    border-radius: 1.5rem;
+    padding: 2rem 1.75rem;
+    position: relative;
+  }
+
+  .singularity-panel::after {
+    content: '✨';
+    position: absolute;
+    top: 1rem;
+    right: 1.25rem;
+    font-size: 1.5rem;
+    opacity: 0.6;
+  }
+
+  .credit-box {
+    margin-top: 1.75rem;
+    padding: 1.1rem 1.25rem;
+    background: rgba(0, 245, 212, 0.08);
+    border-left: 3px solid var(--turquoise);
+    border-radius: 0 0.75rem 0.75rem 0;
+    font-size: 0.9rem;
+    color: rgba(248, 240, 227, 0.85);
+  }
+
+  .credit-box strong {
+    color: var(--turquoise);
+  }
+
+  /* Footer */
+  footer {
+    text-align: center;
+    padding: 3rem 1.25rem 2.5rem;
+    border-top: 1px solid rgba(255, 45, 149, 0.2);
+    margin-top: 2rem;
+  }
+
+  .footer-logo {
+    font-family: 'Cinzel', serif;
+    font-size: 1.3rem;
+    background: linear-gradient(90deg, var(--yellow-gold), var(--pink-electric));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    margin-bottom: 0.5rem;
+  }
+
+  .footer-tag {
+    font-size: 0.85rem;
+    color: rgba(248, 240, 227, 0.65);
+    margin-bottom: 1rem;
+  }
+
+  .peace {
+    font-size: 1.4rem;
+    letter-spacing: 0.3em;
+  }
+
+  /* Decorative elements */
+  .flower {
+    display: inline-block;
+    animation: spin-slow 20s linear infinite;
+  }
+
+  @keyframes spin-slow {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+
+  .divider {
+    width: 120px;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--pink-electric), var(--turquoise), transparent);
+    margin: 1.5rem auto;
+  }
+
+  /* Responsive */
+  @media (max-width: 640px) {
+    .eclipse-item {
+      grid-template-columns: 1fr;
+      gap: 0.35rem;
+    }
+    .sign-glyph {
+      width: 56px;
+      height: 56px;
+      font-size: 2.2rem;
+    }
+    .panel {
+      padding: 1.35rem 1.1rem;
+    }
+  }
+
+  /* Accessibility */
+  a:focus-visible,
+  button:focus-visible {
+    outline: 2px solid var(--turquoise);
+    outline-offset: 3px;
+  }
+
+  /* Print friendliness */
+  @media print {
+    .cosmic-bg, .stars, nav { display: none; }
+    body { background: white; color: black; }
+    .panel, .forecast-block { border: 1px solid #ccc; break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<div class="cosmic-bg"></div>
+<div class="stars" aria-hidden="true"></div>
+
+<header>
+  <div class="hero-glow"></div>
+  <div class="container">
+    <p class="publication-tag">The Singularity — 2036</p>
+    <h1 class="hero-title">COSMIC YEAR 2027</h1>
+    <p class="hero-sub">A Psychedelic Horoscope for All Twelve Signs</p>
+    <p class="hero-tagline">Love · Light · &amp; the Singularity</p>
+    <div class="divider"></div>
+    <p class="byline">A publication by <strong>Phoenix Avalon Gold</strong></p>
+  </div>
+</header>
+
+<nav aria-label="Page navigation">
+  <div class="nav-inner">
+    <a href="#overview">Sky Overview</a>
+    <a href="#eclipses">Eclipses</a>
+    <a href="#horoscopes">Horoscopes</a>
+    <a href="#aries">♈ Aries</a>
+    <a href="#taurus">♉ Taurus</a>
+    <a href="#gemini">♊ Gemini</a>
+    <a href="#cancer">♋ Cancer</a>
+    <a href="#leo">♌ Leo</a>
+    <a href="#virgo">♍ Virgo</a>
+    <a href="#libra">♎ Libra</a>
+    <a href="#scorpio">♏ Scorpio</a>
+    <a href="#sagittarius">♐ Sag</a>
+    <a href="#capricorn">♑ Cap</a>
+    <a href="#aquarius">♒ Aqua</a>
+    <a href="#pisces">♓ Pisces</a>
+    <a href="#road-to-2036">Road to 2036</a>
+  </div>
+</nav>
+
+<main>
+  <!-- INTRO -->
+  <section id="intro">
+    <div class="container">
+      <div class="panel">
+        <p style="font-size: 1.1rem; margin-bottom: 1rem;">
+          Welcome, cosmic traveler. Pull up a beanbag, light something fragrant (or don’t — your vibes, your rules), and settle in. This is not your average glossy-magazine horoscope. This is a love letter written under the influence of rainbow spirals, mandalas, and the distinct feeling that the future is already leaking into the present.
+        </p>
+        <p style="margin-bottom: 1rem;">
+          2027 is the year the slow planets <em>settle in</em>. Saturn and Neptune spend the whole year in Aries. Uranus is firmly in Gemini. Pluto continues its long residency in Aquarius. Jupiter finishes its dramatic run through Leo and strides into Virgo in late July. The sky is no longer announcing brand-new chapters — it is asking us to live inside the ones that opened in 2025 and 2026.
+        </p>
+        <p>
+          What follows is tropical astrology, offered with warmth, curiosity, and a healthy respect for the difference between symbolic language and laboratory science. Take what resonates. Leave the rest on the altar of personal sovereignty. <span class="flower">🌼</span>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLANETARY OVERVIEW -->
+  <section id="overview">
+    <div class="container">
+      <h2 class="section-title">The Sky of 2027</h2>
+      <p class="section-intro">
+        The major outer-planet picture for the year — where the long waves are moving, and what they might be asking of the collective.
+      </p>
+
+      <div class="planet-grid">
+        <div class="planet-card">
+          <span class="planet-symbol" aria-hidden="true">♄</span>
+          <div class="planet-name">Saturn in Aries</div>
+          <div class="planet-pos">All year · ~8° → 28° Aries</div>
+          <p class="planet-desc">Discipline meets the pioneer. Saturn asks: what new identity are you willing to build, brick by deliberate brick? Stations retrograde 9 August, direct 24 December.</p>
+        </div>
+        <div class="planet-card">
+          <span class="planet-symbol" aria-hidden="true">♆</span>
+          <div class="planet-name">Neptune in Aries</div>
+          <div class="planet-pos">All year · early degrees</div>
+          <p class="planet-desc">Dreams of the self, ideals of courage, the dissolution of old masks. Neptune stations retrograde 9 July, direct 15 December. Inspiration needs a body to live in.</p>
+        </div>
+        <div class="planet-card">
+          <span class="planet-symbol" aria-hidden="true">♅</span>
+          <div class="planet-name">Uranus in Gemini</div>
+          <div class="planet-pos">All year · ~1°–10° Gemini</div>
+          <p class="planet-desc">Lightning in the mind, revolution in communication and networks. Turns direct 8 February, retrograde 15 September. Expect the unexpected in how we think and connect.</p>
+        </div>
+        <div class="planet-card">
+          <span class="planet-symbol" aria-hidden="true">♇</span>
+          <div class="planet-name">Pluto in Aquarius</div>
+          <div class="planet-pos">All year · ~4°–7° Aquarius</div>
+          <p class="planet-desc">Power to the collective, transformation of technology and community. Retrograde 8 May – mid-October. The long game of systemic rebirth continues.</p>
+        </div>
+        <div class="planet-card">
+          <span class="planet-symbol" aria-hidden="true">♃</span>
+          <div class="planet-name">Jupiter Leo → Virgo</div>
+          <div class="planet-pos">Enters Virgo 26 July 2027</div>
+          <p class="planet-desc">First half: creative expansion, heart-led risk, generosity. After late July: skill, service, refinement, getting the details right. Direct mid-April in Leo.</p>
+        </div>
+        <div class="planet-card">
+          <span class="planet-symbol" aria-hidden="true">♂</span>
+          <div class="planet-name">Mars Retrograde</div>
+          <div class="planet-pos">10 Jan – 1 Apr 2027</div>
+          <p class="planet-desc">Mars backs through Virgo into Leo. Review of drive, desire, and how we assert. A pause that can refine action rather than stall it — if we let it.</p>
+        </div>
+      </div>
+
+      <div class="panel" style="margin-top: 2rem;">
+        <h3 style="color: var(--turquoise); margin-bottom: 0.75rem; font-size: 1.15rem;">What this means in plain language</h3>
+        <p style="margin-bottom: 0.75rem;">
+          2026 was the year of the great sign changes. 2027 is the year those changes stop being news and become the weather we live inside. Saturn and Neptune walking together through Aries ask us to give form to new identities and ideals without collapsing into fantasy or rigidity. Uranus in Gemini rewires how information moves. Pluto in Aquarius keeps transforming the structures of power, technology, and community. Jupiter’s move from Leo into Virgo shifts the collective focus from radiant self-expression toward craft, health, and useful service.
+        </p>
+        <p>
+          None of this is a guarantee of any particular outcome. Astrology is a language of timing and archetype. What we do with the weather remains our choice.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ECLIPSES -->
+  <section id="eclipses">
+    <div class="container">
+      <h2 class="section-title">2027 Eclipse Calendar</h2>
+      <p class="section-intro">
+        Five eclipses this year — two solar, three lunar. Dates and zodiac positions drawn from astronomical sources (NASA and standard ephemerides). Symbolic notes are interpretive.
+      </p>
+
+      <div class="eclipse-list">
+        <div class="eclipse-item solar">
+          <div class="eclipse-date">6 February 2027</div>
+          <div>
+            <div class="eclipse-type">Annular Solar Eclipse · ~17–18° Aquarius</div>
+            <div class="eclipse-sign">New Moon eclipse on the Aquarius–Leo axis</div>
+            <p class="eclipse-note">A “ring of fire.” Themes of collective vision, friendship, technology, and the tension between individuality and the group. Visible as annular along a path through South America and West Africa.</p>
+          </div>
+        </div>
+        <div class="eclipse-item">
+          <div class="eclipse-date">20 February 2027</div>
+          <div>
+            <div class="eclipse-type">Penumbral Lunar Eclipse · ~2° Virgo</div>
+            <div class="eclipse-sign">Full Moon eclipse opposing the Sun in Pisces</div>
+            <p class="eclipse-note">A softer lunar eclipse. Illumination around service, health, discernment, and the stories we tell about usefulness. Often more felt than seen.</p>
+          </div>
+        </div>
+        <div class="eclipse-item">
+          <div class="eclipse-date">18 July 2027</div>
+          <div>
+            <div class="eclipse-type">Penumbral Lunar Eclipse · ~26° Capricorn</div>
+            <div class="eclipse-sign">Full Moon near the Capricorn–Cancer axis</div>
+            <p class="eclipse-note">A very slight penumbral eclipse. Still carries the symbolic weight of a Full Moon on the axis of public life, responsibility, and emotional foundations.</p>
+          </div>
+        </div>
+        <div class="eclipse-item solar">
+          <div class="eclipse-date">2 August 2027</div>
+          <div>
+            <div class="eclipse-type">Total Solar Eclipse · ~10° Leo</div>
+            <div class="eclipse-sign">New Moon eclipse — totality up to ~6 minutes 23 seconds</div>
+            <p class="eclipse-note">One of the standout eclipses of the decade. Path of totality crosses Spain, North Africa, Egypt and the Arabian Peninsula. Heart, creativity, leadership, and the courage to be seen. A potent reset on the Leo–Aquarius axis.</p>
+          </div>
+        </div>
+        <div class="eclipse-item">
+          <div class="eclipse-date">17 August 2027</div>
+          <div>
+            <div class="eclipse-type">Penumbral Lunar Eclipse · ~24° Aquarius</div>
+            <div class="eclipse-sign">Full Moon closing the Leo–Aquarius eclipse season</div>
+            <p class="eclipse-note">Integration of the August solar eclipse themes. What has been released or claimed around identity, community, and contribution may crystallize here.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOROSCOPES -->
+  <section id="horoscopes">
+    <div class="container">
+      <h2 class="section-title">Horoscopes for All Twelve Signs</h2>
+      <p class="section-intro">
+        Written for your Sun sign, with a nod to Rising and Moon if you know them. Read your Sun first, then explore the others — the sky speaks in chords, not single notes.
+      </p>
+
+      <div class="sign-nav" aria-label="Jump to sign">
+        <a href="#aries">♈ Aries</a>
+        <a href="#taurus">♉ Taurus</a>
+        <a href="#gemini">♊ Gemini</a>
+        <a href="#cancer">♋ Cancer</a>
+        <a href="#leo">♌ Leo</a>
+        <a href="#virgo">♍ Virgo</a>
+        <a href="#libra">♎ Libra</a>
+        <a href="#scorpio">♏ Scorpio</a>
+        <a href="#sagittarius">♐ Sagittarius</a>
+        <a href="#capricorn">♑ Capricorn</a>
+        <a href="#aquarius">♒ Aquarius</a>
+        <a href="#pisces">♓ Pisces</a>
+      </div>
+
+      <!-- ARIES -->
+      <article class="sign-section panel" id="aries">
+        <div class="sign-header">
+          <div class="sign-glyph" aria-hidden="true">♈</div>
+          <div class="sign-title-block">
+            <h3>Aries</h3>
+            <p class="sign-dates">March 21 – April 19 · Cardinal Fire</p>
+          </div>
+        </div>
+        <div class="sign-body">
+          <div class="forecast-block">
+            <h4>2027 Overall</h4>
+            <p>Saturn and Neptune both live in your sign all year. This is not a casual transit — it is a multi-year identity renovation. Saturn asks for integrity in how you begin things; Neptune softens the edges of the old warrior mask so something more authentic can emerge. You are being invited to pioneer a self that is both brave and kind.</p>
+          </div>
+          <div class="forecast-block">
+            <h4>Love &amp; Relationships</h4>
+            <p>Partnership benefits when you lead with presence rather than performance. Early-year Mars retrograde may slow the chase — use it to notice what (and who) actually feeds your fire. Jupiter’s Leo stretch lights up romance and creative play; after late July the tone becomes more practical and service-oriented in relating.</p>
+          </div>
+          <div class="forecast-block">
+            <h4>Career &amp; Creative Opportunities</h4>
+            <p>Authority and visibility are under construction. Projects that require sustained courage do well, especially when paired with clear structure. The August total solar eclipse in Leo activates your creative and romantic sector — a powerful window for launching heart-led work.</p>
+          </div>
+          <div class="forecast-block">
+            <h4>Money &amp; Material Matters</h4>
+            <p>Resources stabilize when you stop treating your energy as infinite. Budget the adrenaline. Collaborative finances and shared investments may need clearer agreements while Saturn tests your boundaries.</p>
+          </div>
+          <div class="forecast-block">
+            <h4>Personal &amp; Spiritual Development</h4>
+            <p>This is a year of conscious self-definition. Meditation, martial arts, solo journeys, or any practice that unites body and will can be profoundly supportive. You are learning that true strength includes the willingness to be soft.</p>
+          </div>
+          <div class="mantra">
+            <div class="mantra-label">Cosmic Mantra</div>
+            <p class="mantra-text">“I begin again — clearer, kinder, and still on fire.”</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- TAURUS -->
+      <article class="sign-section panel" id="taurus">
+        <div class="sign-header">
+          <div class="sign-glyph" aria-hidden="true">♉</div>
+          <div class="sign-title-block">
+            <h3>Taurus</h3>
+            <p class="sign-dates">April 20 – May 20 · Fixed Earth</p>
+          </div>
+        </div>
+        <div class="sign-body">
+          <div class="forecast-block">
+            <h4>2027 Overall</h4>
+            <p>With the heavy outer planets concentrated in neighboring and opposing signs, 2027 asks you to release what has become too solid and to trust subtler forms of security. Uranus has left your sign; the aftershocks of that long awakening continue to settle. Your job is integration — turning revelation into rhythm.</p>
+          </div>
+          <div class="forecast-block">
+            <h4>Love &amp; Relationships</h4>
+            <p>Depth over drama. Connections that honor both pleasure and honesty thrive. Jupiter in Leo (first half) warms your domestic and emotional foundations; later in Virgo it supports practical acts of care and shared routines that actually feel good.</p>
+          </div>
+          <div class="forecast-block">
+            <h4>Career &amp; Creative Opportunities</h4>
+            <p>Behind-the-scenes work, research, and healing-oriented projects carry strong current. The February eclipses and the August Leo solar eclipse can mark turning points around visibility, creative output, and how you are seen by peers.</p>
+          </div>
+          <div class="forecast-block">
+            <h4>Money &amp; Material Matters</h4>
+            <p>A good year to refine rather than expand. Review subscriptions, debts, and the stories you tell about “enough.” Shared resources and inheritances (literal or metaphorical) may require patience and clear paperwork.</p>
+          </div>
+          <div class="forecast-block">
+            <h4>Personal &amp; Spiritual Development</h4>
+            <p>Solitude is productive. Dreamwork, somatic practices, and time in nature help metabolize the last several years of change. You are learning that stability can include movement.</p>
+          </div>
+          <div class="mantra">
+            <div class="mantra-label">Cosmic Mantra</div>
+            <p class="mantra-text">“I root deeper so I can bloom in new directions.”</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- GEMINI -->
+      <article class="sign-section panel" id="gemini">
+        <div class="sign-header">
+          <div class="sign-glyph" aria-hidden="true">♊</div>
+          <div class="sign-title-block">
+            <h3>Gemini</h3>
+            <p class="sign-dates">May 21 – June 20 · Mutable Air</p>
+          </div>
+        </div>
+        <div class="sign-body">
+          <div class="forecast-block">
+            <h4>2027 Overall</h4>
+            <p>Uranus is in your sign all year — the planet of awakening, disruption, and genius lighting up your identity. Expect the unexpected in how you present yourself, think, and connect. This is a multi-year transit; 2027 is still early chapters. Stay curious. Stay flexible. Let the old scripts of “who I am supposed to be” fall away.</p>
+          </div>
+          <div class="forecast-block">
+            <h4>Love &amp; Relationships</h4>
+            <p>Conversations become portals. Partnerships that can handle rapid mental weather and shifting interests will flourish. Those that demand a fixed role may feel the strain. Friendship and romance blur in delicious ways under Uranus and the Aquarius–Leo eclipses.</p>
+          </div>
+          <div class="forecast-block">
+            <h4>Career &amp; Creative Opportunities</h4>
+            <p>Innovation, media, teaching, writing, and network-based work are supercharged. The total solar eclipse in Leo on 2 August lights up your communication sector — a superb window for launching a voice, a channel, a book, or a bold idea.</p>
+          </div>
+          <div class="forecast-block">
+            <h4>Money &amp; Material Matters</h4>
+            <p>Income streams may diversify or arrive through unusual channels. Stay organized enough that brilliance doesn’t turn into chaos. Collaborative finances benefit from transparent talk.</p>
+          </div>
+          <div class="forecast-block">
+            <h4>Personal &amp; Spiritual Development</h4>
+            <p>Your nervous system is the temple this year. Practices that calm and electrify in balance — breathwork, dance, learning that feels alive — keep you from short-circuiting. You are becoming a clearer channel.</p>
+          </div>
+          <div class="mantra">
+            <div class="mantra-label">Cosmic Mantra</div>
+            <p class="mantra-text">“I am the conversation the future is having with itself.”</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- CANCER -->
+      <article class="sign-section panel" id="cancer">
+        <div class="sign-header">
+          <div class="sign-glyph" aria-hidden="true">♋</div>
+          <div class="sign-title-block">
+            <h3>Cancer</h3>
+            <p class="sign-dates">June 21 – July 22 · Cardinal Water</p>
+          </div>
+        </div>
+        <div class="sign-body">
+          <div class="forecast-block">
+            <h4>2027 Overall</h4>
+            <p>Saturn and Neptune in Aries activate your career and public-life sector all year. Ambition meets idealism; the question is whether you can build a vocation that also feels like home. Pluto in Aquarius continues to transform shared resources, intimacy, and the deeper currents of power in your life.</p>
+          </div>
+          <div class="forecast-block">
+            <h4>Love &amp; Relationships</h4>
+            <p>Emotional honesty is non-negotiable. Jupiter’s time in Leo (until late July) blesses your resources and sense of self-worth — feeling valuable makes it easier to receive love. After Jupiter enters Virgo, relationships benefit from practical care and small daily rituals of devotion.</p>
+          </div>
+          <div class="forecast-block">
+            <h4>Career &amp; Creative Opportunities</h4>
+            <p>Visibility and responsibility increase. Leadership roles that allow you to protect or nurture something (or someone) suit you. The August Leo eclipse can mark a turning point in how you value your own creative output and the income it generates.</p>
+          </div>
+          <div class="forecast-block">
+            <h4>Money &amp; Material Matters</h4>
+            <p>Self-worth and net-worth are in active dialogue. Investments in skills, tools, or a home base can pay off when approached with both heart and spreadsheet. Watch for over-giving as a way to feel secure.</p>
+          </div>
+          <div class="forecast-block">
+            <h4>Personal &amp; Spiritual Development</h4>
+            <p>Your public face and private needs are renegotiating their contract. Create sanctuary. The more regulated your inner world, the more gracefully you can meet outer demands.</p>
+          </div>
+          <div class="mantra">
+            <div class="mantra-label">Cosmic Mantra</div>
+            <p class="mantra-text">“I build a life that feels like belonging — starting with myself.”</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- LEO -->
+      <article class="sign-section panel" id="leo">
+        <div class="sign-header">
+          <div class="sign-glyph" aria-hidden="true">♌</div>
+          <div class="sign-title-block">
+            <h3>Leo</h3>
+            <p class="sign-dates">July 23 – August 22 · Fixed Fire</p>
+          </div>
+        </div>
+        <div class="sign-body">
+          <div class="forecast-block">
+            <h4>2027 Overall</h4>
+            <p>Jupiter spends the first half of the year in your sign — a classic growth and confidence transit. Then, on 26 July, it moves into Virgo and your sector of resources and self-worth. The total solar eclipse of 2 August falls in Leo: a once-in-a-cycle reset of identity, creativity, and how you take up space. This is your year to be seen — and to refine what being seen is for.</p>
+          </div>
+          <div class="forecast-block">
+            <h4>Love &amp; Relationships</h4>
+            <p>Warmth, play, and generosity open doors. Partners who celebrate your light rather than compete with it are keepers. After Jupiter shifts, the focus turns toward practical support and shared daily life. The eclipses on the Leo–Aquarius axis can bring fated-feeling meetings or clear endings.</p>
+          </div>
+          <div class="forecast-block">
+            <h4>Career &amp; Creative Opportunities</h4>
+            <p>Creative risk is favored, especially before late July. Leadership that inspires rather than dominates lands well. The August total solar eclipse is a powerful launch or rebrand window — heart-centered projects have cosmic wind behind them.</p>
+          </div>
+          <div class="forecast-block">
+            <h4>Money &amp; Material Matters</h4>
+            <p>Expansion first, then refinement. Use the Jupiter-in-Leo period to dream bigger about income; use Jupiter-in-Virgo to install systems that make the dream sustainable. Avoid over-promising from pure enthusiasm.</p>
+          </div>
+          <div class="forecast-block">
+            <h4>Personal &amp; Spiritual Development</h4>
+            <p>You are updating the myth of yourself. Who are you when the applause is not the point? Practices that connect you to joy without performance will deepen your radiance.</p>
+          </div>
+          <div class="mantra">
+            <div class="mantra-label">Cosmic Mantra</div>
+            <p class="mantra-text">“My light is not a performance — it is a gift I choose to share.”</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- VIRGO -->
+      <article class="sign-section panel" id="virgo">
+        <div class="sign-header">
+          <div class="sign-glyph" aria-hidden="true">♍</div>
+          <div class="sign-title-block">
+            <h3>Virgo</h3>
+            <p class="sign-dates">August 23 – September 22 · Mutable Earth</p>
+          </div>
+        </div>
+        <div class="sign-body">
+          <div class="forecast-block">
+            <h4>2027 Overall</h4>
+            <p>Mars opens the year retrograde in your sign, inviting a deep review of how you apply effort and where perfectionism has become a cage. Then, on 26 July, Jupiter enters Virgo for a year-plus stay — one of the most supportive growth transits available. The second half of 2027 and into 2028 is primed for skill-building, health upgrades, and work that actually helps.</p>
+          </div>
+          <div class="forecast-block">
+            <h4>Love &amp; Relationships</h4>
+            <p>Service can be an act of love when it is chosen, not compelled. Clarify the difference. Jupiter’s arrival in your sign boosts confidence and magnetism; you may find yourself more willing to be received as well as useful.</p>
+          </div>
+          <div class="forecast-block">
+            <h4>Career &amp; Creative Opportunities</h4>
+            <p>Craft, analysis, healing arts, and systems design are highlighted. The February lunar eclipse in Virgo and Jupiter’s ingress later in the year bookend a powerful period of professional refinement and recognition for competence.</p>
+          </div>
+          <div class="forecast-block">
+            <h4>Money &amp; Material Matters</h4>
+            <p>Practical magic. Budgets, health investments, and tools that increase efficiency pay dividends. Jupiter can expand income through expertise — make sure your rates and boundaries reflect your actual value.</p>
+          </div>
+          <div class="forecast-block">
+            <h4>Personal &amp; Spiritual Development</h4>
+            <p>The body is the altar. Routines that are kind as well as effective will stick. You are learning that excellence does not require self-punishment.</p>
+          </div>
+          <div class="mantra">
+            <div class="mantra-label">Cosmic Mantra</div>
+            <p class="mantra-text">“I refine with love. My usefulness includes my joy.”</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- LIBRA -->
+      <article class="sign-section panel" id="libra">
+        <div class="sign-header">
+          <div class="sign-glyph" aria-hidden="true">♎</div>
+          <div class="sign-title-block">
+            <h3>Libra</h3>
+            <p class="sign-dates">September 23 – October 22 · Cardinal Air</p>
+          </div>
+        </div>
+        <div class="sign-body">
+          <div class="forecast-block">
+            <h4>2027 Overall</h4>
+            <p>Saturn and Neptune in Aries occupy your relationship axis all year. Partnerships — romantic, business, creative — are the primary classroom. Commitments deepen or dissolve according to whether they can hold both structure and soul. Pluto in Aquarius continues to transform your creative life, romance, and relationship with risk.</p>
+          </div>
+          <div class="forecast-block">
+            <h4>Love &amp; Relationships</h4>
+            <p>This is a defining year for one-to-one bonds. Clarity beats harmony-at-all-costs. The eclipses on the Leo–Aquarius axis activate friendship, community, and the groups that shape your identity. Some relationships may shift from one-to-one into a wider web — or the reverse.</p>
+          </div>
+          <div class="forecast-block">
+            <h4>Career &amp; Creative Opportunities</h4>
+            <p>Collaboration is potent when roles are explicit. Creative projects that involve an audience or a cause benefit from Pluto’s long stay in your sector of joy and performance. Jupiter in Leo (early year) supports networking; in Virgo it favors behind-the-scenes excellence.</p>
+          </div>
+          <div class="forecast-block">
+            <h4>Money &amp; Material Matters</h4>
+            <p>Shared finances, contracts, and joint ventures need extra attention. Fairness is not the same as equal split — define terms that actually work. Personal income stabilizes through consistent, skilled effort after Jupiter enters Virgo.</p>
+          </div>
+          <div class="forecast-block">
+            <h4>Personal &amp; Spiritual Development</h4>
+            <p>You are learning the difference between peacekeeping and true peace. Boundaries are an act of beauty. Solo time is not a failure of relationship; it is its fertilizer.</p>
+          </div>
+          <div class="mantra">
+            <div class="mantra-label">Cosmic Mantra</div>
+            <p class="mantra-text">“I choose balance that includes me.”</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- SCORPIO -->
+      <article class="sign-section panel" id="scorpio">
+        <div class="sign-header">
+          <div class="sign-glyph" aria-hidden="true">♏</div>
+          <div class="sign-title-block">
+            <h3>Scorpio</h3>
+            <p class="sign-dates">October 23 – November 21 · Fixed Water</p>
+          </div>
+        </div>
+        <div class="sign-body">
+          <div class="forecast-block">
+            <h4>2027 Overall</h4>
+            <p>Saturn and Neptune in Aries work your sector of daily work, health, and service. The invitation is to make your routines and labors more sustainable and soulful. Pluto in Aquarius continues its long transformation of your home, roots, and emotional foundations — a multi-year renovation of what “safe” means.</p>
+          </div>
+          <div class="forecast-block">
+            <h4>Love &amp; Relationships</h4>
+            <p>Intimacy deepens when you allow ordinary tenderness alongside the intensity you are famous for. Jupiter in Leo warms friendships and community; later in Virgo it supports practical alliance and shared projects. Trust is built in the small consistent gestures.</p>
+          </div>
+          <div class="forecast-block">
+            <h4>Career &amp; Creative Opportunities</h4>
+            <p>Mastery through repetition. Roles that involve research, crisis navigation, healing, or systemic change suit the current sky. The August Leo eclipse can spotlight your public reputation and long-term goals — a powerful moment to claim a new professional identity.</p>
+          </div>
+          <div class="forecast-block">
+            <h4>Money &amp; Material Matters</h4>
+            <p>Shared resources, taxes, debts, and investments are active. Transparency prevents power struggles. Building a more resilient home base (literal or figurative) is a worthy use of energy and capital.</p>
+          </div>
+          <div class="forecast-block">
+            <h4>Personal &amp; Spiritual Development</h4>
+            <p>Your underworld skills are needed in daylight. Practices that metabolize intensity — therapy, ritual, embodied movement — keep the power clean. You are learning to regenerate without disappearing.</p>
+          </div>
+          <div class="mantra">
+            <div class="mantra-label">Cosmic Mantra</div>
+            <p class="mantra-text">“I transform what I touch — including my own daily life.”</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- SAGITTARIUS -->
+      <article class="sign-section panel" id="sagittarius">
+        <div class="sign-header">
+          <div class="sign-glyph" aria-hidden="true">♐</div>
+          <div class="sign-title-block">
+            <h3>Sagittarius</h3>
+            <p class="sign-dates">November 22 – December 21 · Mutable Fire</p>
+          </div>
+        </div>
+        <div class="sign-body">
+          <div class="forecast-block">
+            <h4>2027 Overall</h4>
+            <p>Saturn and Neptune in Aries light up your sector of creativity, romance, risk, and children (literal or metaphorical). This is a year to give form to inspiration and to take courageous, structured bets on joy. Uranus in Gemini opposes your sign from the relationship axis, bringing unexpected developments in partnership and self-other dynamics.</p>
+          </div>
+          <div class="forecast-block">
+            <h4>Love &amp; Relationships</h4>
+            <p>Freedom and commitment renegotiate their terms. Partners who can travel with you — mentally, spiritually, or geographically — fare best. Uranus can bring sudden attractions or sudden clarity about what no longer fits. Stay honest; the truth liberates.</p>
+          </div>
+          <div class="forecast-block">
+            <h4>Career &amp; Creative Opportunities</h4>
+            <p>Publishing, teaching, travel, and big-picture vision work are favored. Jupiter’s move into Virgo activates your career sector from late July — a strong window for professional advancement through competence and useful contribution. The Leo eclipse season can catalyze creative launches.</p>
+          </div>
+          <div class="forecast-block">
+            <h4>Money &amp; Material Matters</h4>
+            <p>Income may come through teaching, content, or cross-cultural work. After Jupiter enters Virgo, career-related earnings have growth potential. Avoid over-extending on pure optimism; pair the vision with a plan.</p>
+          </div>
+          <div class="forecast-block">
+            <h4>Personal &amp; Spiritual Development</h4>
+            <p>Your philosophy is being stress-tested by real relationship and real creative risk. Update the map. Practices that combine movement and meaning — pilgrimage, dance, martial arts, wilderness time — keep the fire clean.</p>
+          </div>
+          <div class="mantra">
+            <div class="mantra-label">Cosmic Mantra</div>
+            <p class="mantra-text">“I aim my arrows at a future worthy of my faith.”</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- CAPRICORN -->
+      <article class="sign-section panel" id="capricorn">
+        <div class="sign-header">
+          <div class="sign-glyph" aria-hidden="true">♑</div>
+          <div class="sign-title-block">
+            <h3>Capricorn</h3>
+            <p class="sign-dates">December 22 – January 19 · Cardinal Earth</p>
+          </div>
+        </div>
+        <div class="sign-body">
+          <div class="forecast-block">
+            <h4>2027 Overall</h4>
+            <p>Saturn and Neptune in Aries occupy your home and emotional-foundation sector all year. The structures of belonging — family patterns, physical home, inner sense of safety — are under renovation. Pluto in Aquarius continues to transform your resources and values. This is quiet, deep work that sets the stage for the next climb.</p>
+          </div>
+          <div class="forecast-block">
+            <h4>Love &amp; Relationships</h4>
+            <p>Emotional availability is the growth edge. Partners who respect your need for both solitude and loyalty will feel like home. Jupiter in Leo (early year) blesses intimacy and shared resources; later in Virgo it supports learning and travel together.</p>
+          </div>
+          <div class="forecast-block">
+            <h4>Career &amp; Creative Opportunities</h4>
+            <p>Public ambition may take a back seat to consolidating the base. That said, the skills you refine in private become the platform for later visibility. The July Capricorn lunar eclipse can mark a turning point in emotional or domestic priorities that ultimately frees career energy.</p>
+          </div>
+          <div class="forecast-block">
+            <h4>Money &amp; Material Matters</h4>
+            <p>Pluto’s long stay in your resource sector continues to purge and empower. Debt, investment, and income streams that lack integrity get exposed; those aligned with your deeper values strengthen. Patience is a financial strategy.</p>
+          </div>
+          <div class="forecast-block">
+            <h4>Personal &amp; Spiritual Development</h4>
+            <p>You are rebuilding the inner mountain. Ancestral patterns, body memory, and the stories of “how it has always been” are available for conscious revision. Gentleness is not the opposite of strength here — it is its foundation.</p>
+          </div>
+          <div class="mantra">
+            <div class="mantra-label">Cosmic Mantra</div>
+            <p class="mantra-text">“I build from the roots up. My foundation is alive.”</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- AQUARIUS -->
+      <article class="sign-section panel" id="aquarius">
+        <div class="sign-header">
+          <div class="sign-glyph" aria-hidden="true">♒</div>
+          <div class="sign-title-block">
+            <h3>Aquarius</h3>
+            <p class="sign-dates">January 20 – February 18 · Fixed Air</p>
+          </div>
+        </div>
+        <div class="sign-body">
+          <div class="forecast-block">
+            <h4>2027 Overall</h4>
+            <p>Pluto is in your sign all year — the once-in-a-lifetime identity transformation continues. You are being composted and reconstituted at the level of selfhood, power, and contribution to the collective. The February annular solar eclipse and the August lunar eclipse both fall in Aquarius, amplifying the theme. Saturn and Neptune in Aries activate your communication and learning sector: new ideas need disciplined expression.</p>
+          </div>
+          <div class="forecast-block">
+            <h4>Love &amp; Relationships</h4>
+            <p>Authenticity is magnetic. Relationships that cannot evolve with you may complete. Those that can become laboratories of mutual freedom. Jupiter in Leo opposes your sign for the first half of the year, spotlighting partnership and the art of relating as equals.</p>
+          </div>
+          <div class="forecast-block">
+            <h4>Career &amp; Creative Opportunities</h4>
+            <p>You are meant to contribute something that outlasts trends. Technology, community design, progressive causes, and original thought are natural channels. The eclipses can mark public recognition or a decisive shift in role. Speak the future you want to help build.</p>
+          </div>
+          <div class="forecast-block">
+            <h4>Money &amp; Material Matters</h4>
+            <p>Income may come through networks, innovation, or unconventional paths. Shared resources and intimate financial entanglements (Pluto territory for other signs) are less the focus; personal agency and value alignment are more so. Invest in tools that amplify your unique signal.</p>
+          </div>
+          <div class="forecast-block">
+            <h4>Personal &amp; Spiritual Development</h4>
+            <p>This is ego death as evolutionary strategy. Let outdated versions of “who I am in the group” dissolve. Practices that connect you to something larger — meditation, activism, art, science — keep the transformation purposeful rather than purely chaotic.</p>
+          </div>
+          <div class="mantra">
+            <div class="mantra-label">Cosmic Mantra</div>
+            <p class="mantra-text">“I become the future I have always sensed was possible.”</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- PISCES -->
+      <article class="sign-section panel" id="pisces">
+        <div class="sign-header">
+          <div class="sign-glyph" aria-hidden="true">♓</div>
+          <div class="sign-title-block">
+            <h3>Pisces</h3>
+            <p class="sign-dates">February 19 – March 20 · Mutable Water</p>
+          </div>
+        </div>
+        <div class="sign-body">
+          <div class="forecast-block">
+            <h4>2027 Overall</h4>
+            <p>Saturn and Neptune in Aries activate your sector of resources, self-worth, and the material body of your life. The dream must grow legs and a bank account. Pluto in Aquarius continues its long work on your inner world, solitude, and the unconscious — a deep psychic decluttering that ultimately frees energy for the outer life.</p>
+          </div>
+          <div class="forecast-block">
+            <h4>Love &amp; Relationships</h4>
+            <p>Compassion remains your superpower; discernment is the skill to pair with it. Jupiter in Leo (early year) warms daily work and health routines that support relating; later in Virgo it blesses partnership through practical devotion and shared problem-solving. Boundaried empathy is still empathy.</p>
+          </div>
+          <div class="forecast-block">
+            <h4>Career &amp; Creative Opportunities</h4>
+            <p>Creative and spiritual work benefit when given structure and fair compensation. The February eclipses (Aquarius solar, Virgo lunar) can mark shifts in public role and the service dimension of your vocation. You do not have to suffer to be of service.</p>
+          </div>
+          <div class="forecast-block">
+            <h4>Money &amp; Material Matters</h4>
+            <p>This is a key year for financial embodiment. Track the flow. Charge what your work is worth. Saturn helps you build containers that keep the dream from dissolving; Neptune reminds you that the containers exist to hold something sacred.</p>
+          </div>
+          <div class="forecast-block">
+            <h4>Personal &amp; Spiritual Development</h4>
+            <p>The veil is thin, as usual — and this year you are asked to bring the visions into form. Grounding practices are not a betrayal of the mystical; they are how the mystical becomes livable. Rest is productive.</p>
+          </div>
+          <div class="mantra">
+            <div class="mantra-label">Cosmic Mantra</div>
+            <p class="mantra-text">“I give my dreams a body, a boundary, and a place to land.”</p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ROAD TO 2036 -->
+  <section id="road-to-2036">
+    <div class="container">
+      <h2 class="section-title">The Road to 2036</h2>
+      <p class="section-intro">
+        A symbolic exploration of the outer-planet pattern and the cultural conversation around technological acceleration and collective transformation.
+      </p>
+
+      <div class="singularity-panel">
+        <p style="margin-bottom: 1rem; font-size: 1.05rem;">
+          Something is accelerating. You can feel it in the culture, in the pace of invention, in the way the future keeps arriving ahead of schedule. Astrologers and futurists alike have been watching the outer planets — especially Uranus, Neptune, and Pluto — as they move into signs associated with mind, identity, and the collective.
+        </p>
+        <p style="margin-bottom: 1rem;">
+          <strong style="color: var(--turquoise);">Uranus in Gemini</strong> (roughly 2025/26 through the early 2030s) is the lightning of new thought, new networks, new ways of processing and sharing information. It is the sky’s signature for revolutions in communication, learning, and the nervous system of the culture.
+        </p>
+        <p style="margin-bottom: 1rem;">
+          <strong style="color: var(--turquoise);">Pluto in Aquarius</strong> (2023/24 through the early 2040s) is the long, deep transformation of power, technology, community, and the idea of the human itself. Aquarius is the sign of the network, the collective, the experiment. Pluto does not do surface renovations.
+        </p>
+        <p style="margin-bottom: 1rem;">
+          <strong style="color: var(--turquoise);">Neptune in Aries</strong> (from 2025/26) brings the dream of the self, the ideal of the pioneer, the spiritualization — or the illusion — of courage and new beginnings. Paired with Saturn in the same sign for several years, it asks whether our visions of the future can survive contact with discipline and reality.
+        </p>
+        <p style="margin-bottom: 1rem;">
+          Together, these placements form a symbolic backdrop for questions that are already urgent: What does artificial intelligence mean for human identity and agency? How do we stay conscious — and kind — inside systems that are learning faster than we are? What does collective transformation actually look like when it is not only a metaphor?
+        </p>
+        <p style="margin-bottom: 1.25rem;">
+          This publication, <em>The Singularity — 2036</em>, takes its name and part of its inspiration from conversations in the astrological community about a possible intensification of these themes around the mid-2030s. The British astrologer <strong>Steve Judd</strong>, drawing on decades of pattern-watching, has spoken of a significant threshold in human consciousness and technological development in the vicinity of 2035–2036. His work has helped many people orient to the larger cycles. The interpretations and creative framing on this site are my own; they are offered as poetic and symbolic exploration, not as prediction or proof.
+        </p>
+        <p>
+          Astrology does not prove that a technological singularity will occur in 2036 — or that “the singularity” is even the right metaphor. What the sky does offer is a language for timing, archetype, and the quality of the questions we are living inside. 2027 is one step on that road: a year of settling into the new planetary weather, of practicing the skills of discernment, courage, and community that the coming decade may ask of us.
+        </p>
+
+        <div class="credit-box">
+          <strong>With appreciation:</strong> Steve Judd’s long-term observational work and public teaching on outer-planet cycles and consciousness evolution have been a catalyst for many of us thinking about the mid-2030s. Any errors of emphasis or interpretation here are mine alone. This page distinguishes his contributions from my original writing and does not claim scientific certainty for any future scenario.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLOSING -->
+  <section>
+    <div class="container">
+      <div class="panel" style="text-align: center;">
+        <p class="script" style="font-size: 1.3rem; color: var(--pink-soft); margin-bottom: 1rem;">
+          The stars incline; they do not compel.
+        </p>
+        <p style="margin-bottom: 1rem;">
+          May 2027 find you curious, resourced, and in good company — human and cosmic alike.
+        </p>
+        <p style="color: var(--turquoise); letter-spacing: 0.1em;">
+          Love, light, and the long strange trip toward 2036.
+        </p>
+        <div class="divider"></div>
+        <p style="font-size: 0.9rem; color: rgba(248, 240, 227, 0.7);">
+          — Phoenix Avalon Gold · The Singularity
+        </p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-logo">The Singularity — 2036</div>
+  <p class="footer-tag">A psychedelic astrology publication by Phoenix Avalon Gold</p>
+  <p class="peace">☮️ 🌼 ✨</p>
+  <p style="margin-top: 1rem; font-size: 0.8rem; color: rgba(248, 240, 227, 0.5);">
+    Tropical astrology · Symbolic interpretation · Not scientific prediction
+  </p>
+</footer>
+
+</body>
+</html>
